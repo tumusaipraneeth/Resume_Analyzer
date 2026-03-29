@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Python environments and caches
+__pycache__/
+*.pyc
+env/
+venv/
+
+# Uploaded PDFs and temp files
+backend/uploads/
+.DS_Store
+
+# Environment variables (for when you add JWT secrets or database passwords later)
+.env
